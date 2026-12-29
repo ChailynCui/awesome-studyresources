@@ -23,7 +23,9 @@
 
 ### 间隔重复
 
-*待添加...*
+| 资源 | 类型 | 语言 | 推荐理由 | 贡献者 |
+|------|------|------|----------|--------|
+| [How to remember Chinese characters](https://zigrove.com/learn/remember-characters.html) | 📝 博客 | 🇬🇧 英文 | 用“水”字演示如何分开复习字形、字义和读音，过几天再遮住答案，看看哪一项还记得。 | Sn0wSG |
 
 ---
 
